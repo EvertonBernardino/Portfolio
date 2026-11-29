@@ -3,7 +3,6 @@
 
 .card__icon { margin-bottom: .75rem; }
 .services__list .card { border-bottom-color: transparent; }
-.services__list .card:nth-child(2) { border-bottom-color: var(--blue-light); }
 
 .services__list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .services__list::-webkit-scrollbar { display: none; }
@@ -11,3 +10,15 @@
 .services__nav { display: flex; gap: .75rem; }
 .services__arrow { background: none; border: 0; color: var(--blue-light); font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 0 .4rem; }
 .services__arrow:hover { color: var(--text); }
+
+/* Linha azul: só no card selecionado pelas setas < > */
+.services__list { position: relative; }
+.services__list .card { position: relative; }
+.services__list .card:hover { border-bottom-color: transparent; }
+.services__list .card::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px;
+  background: var(--blue-light); transform: scaleX(0); transform-origin: left; transition: transform .3s ease;
+}
+.services__list .card.is-active::after { transform: scaleX(1); }
+.services__arrow:disabled { opacity: .3; cursor: default; }
+.services__arrow:disabled:hover { color: var(--blue-light); }

@@ -1,5 +1,11 @@
 .site-footer { background: var(--bg-alt); padding-top: 3rem; border-top: 2px solid var(--blue); }
 .footer__grid { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
-.footer__social { display: flex; gap: 1.2rem; }
+.footer__contacts { display: grid; gap: .6rem; margin-bottom: 1rem; }
+.footer__contacts li, .footer__social a { display: flex; align-items: center; gap: .6rem; }
+.footer__icon { flex: none; }
+.footer__contacts a:hover { color: var(--blue-light); }
+.footer__social { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; align-self: flex-start; margin-top: 2.6rem; }
+.footer__social a { padding: .4rem 0; transition: transform .2s, color .2s; }
+.footer__social a:hover { transform: translateY(-2px); }
 .footer__social a:hover, .site-footer a[href^="mailto"]:hover { color: var(--blue-light); }
 .footer__copy { text-align: center; margin: 2rem 0 0; padding: 1rem; font-size: .8rem; border-top: 1px solid #1b2538; }
