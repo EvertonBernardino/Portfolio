@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Portfólio profissional
 
 Site estático em HTML, CSS e JavaScript (ES modules), sem dependências além da fonte Poppins.
@@ -20,4 +19,3 @@ Os vídeos são incorporados com o código de incorporação do YouTube (iframe 
 =======
 # Portifiolo
  
->>>>>>> 2a09fbd7e6f5f0e908112deeb57097d0ffe31585
