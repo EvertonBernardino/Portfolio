@@ -1,0 +1,13 @@
+.services__grid { display: grid; grid-template-columns: 1fr 2.4fr; gap: 2rem; align-items: center; }
+.services__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+
+.card__icon { margin-bottom: .75rem; }
+.services__list .card { border-bottom-color: transparent; }
+.services__list .card:nth-child(2) { border-bottom-color: var(--blue-light); }
+
+.services__list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.services__list::-webkit-scrollbar { display: none; }
+.services__list .card { flex: 0 0 calc((100% - 2rem) / 3); scroll-snap-align: start; }
+.services__nav { display: flex; gap: .75rem; }
+.services__arrow { background: none; border: 0; color: var(--blue-light); font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 0 .4rem; }
+.services__arrow:hover { color: var(--text); }

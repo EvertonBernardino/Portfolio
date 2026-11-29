@@ -1,0 +1,24 @@
+.skills { background: linear-gradient(rgba(8, 12, 20, .55), rgba(8, 12, 20, .55)), url("../../assets/images/backgrounds/skills-bg.svg") center / cover; }
+.skills__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem 3rem; background: rgba(26, 92, 255, .18); padding: 2rem; }
+.skills__list li { font-size: .8rem; font-weight: 500; }
+.skill__head { display: flex; justify-content: space-between; margin-bottom: .45rem; }
+.skill__value { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* Barra com efeito de água: uma única onda na ponta do preenchimento */
+.skill__bar { height: 16px; border-radius: 16px; background: #fff; overflow: hidden; }
+.skill__fill {
+  position: relative; height: 100%; width: var(--value, 0%); border-radius: 16px 0 0 16px; overflow: hidden;
+  background: var(--bar, var(--blue-light));
+  transition: width 1.8s cubic-bezier(.2, .7, .2, 1);
+}
+.skill__fill::after { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 14px; background-repeat: repeat-y; background-size: 14px 16px; }
+.skill__fill::after { background-image: url("../../assets/icons/wave-edge.svg"); animation: wave-rise 2.4s linear infinite; }
+/* A ondulação sobe pela ponta da barra */
+@keyframes wave-rise { to { background-position-y: 16px; } }
+
+.skills__list li:nth-child(1), .skills__list li:nth-child(7) { --bar: #ff2d6f; }
+.skills__list li:nth-child(2), .skills__list li:nth-child(8) { --bar: #b44cff; }
+.skills__list li:nth-child(3), .skills__list li:nth-child(9) { --bar: #6a5cff; }
+.skills__list li:nth-child(4), .skills__list li:nth-child(10) { --bar: #0a9bff; }
+.skills__list li:nth-child(5) { --bar: #1ab7ff; }
+.skills__list li:nth-child(6) { --bar: #b4d000; }
