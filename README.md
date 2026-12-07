@@ -81,6 +81,10 @@ Os vídeos usam o código de incorporação do YouTube (iframe `youtube.com/embe
 
 Para adicionar um vídeo, copie um item de vídeo do YouTube em `index.html` e troque o código em `data-youtube` e o endereço da capa (`i.ytimg.com/vi/CÓDIGO/hqdefault.jpg`).
 
+## Contador de acessos (GoatCounter)
+
+As visitas são registradas pelo GoatCounter (conta `ceverton`, sem cookies), com o script no fim do `index.html`. O número aparece no rodapé (`js/counter.js`) e só é exibido se o contador público estiver ativado: em goatcounter.com, **Settings → Allow adding visitor counts on your website**. Sem isso, ou com bloqueador de anúncios, o contador fica oculto e o resto do site funciona normalmente. O painel de estatísticas fica em https://ceverton.goatcounter.com.
+
 ## Personalizar
 
 - **Textos e seções:** `index.html`.

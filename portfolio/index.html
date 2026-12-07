@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everton Bernardino | ADS, Programador e Design Gráfico</title>
+  <meta name="description" content="Portfólio de Everton Bernardino: análise e desenvolvimento de sistemas, programação, design gráfico e marketing digital.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Great+Vibes&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/hero.css">
+  <link rel="stylesheet" href="css/components/about.css">
+  <link rel="stylesheet" href="css/components/services.css">
+  <link rel="stylesheet" href="css/components/portfolio.css">
+  <link rel="stylesheet" href="css/components/skills.css">
+  <link rel="stylesheet" href="css/components/experience.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Principal">
+      <a href="#inicio" class="logo" data-scroll-top aria-label="Everton Bernardino, voltar ao início">
+        <svg class="logo__mark" viewBox="0 0 60 48" aria-hidden="true" focusable="false">
+          <path class="logo__hex" pathLength="1" d="M22 2L41 13V35L22 46L3 35V13Z"/>
+          <path class="logo__trace" pathLength="1" d="M41 35L48 42H56"/>
+          <circle class="logo__node" cx="57" cy="42" r="2"/>
+          <text class="logo__mono" x="22" y="29" text-anchor="middle">EB</text>
+        </svg>
+        <span class="logo__text">Everton Bernardino</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+      <ul class="nav__list" id="menu">
+        <li><a href="#inicio" data-scroll-top>Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#conhecimento">Conhecimento</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <span class="deco deco--target" aria-hidden="true"></span>
+      <span class="deco deco--circle" aria-hidden="true"></span>
+      <div class="container hero__content">
+        <h1>Olá, eu sou Everton Bernardino.</h1>
+        <p>Bem-vindo ao meu portfólio. Aqui você encontra minhas habilidades, alguns dos trabalhos que realizei, meus níveis de conhecimento e minha trajetória profissional.</p>
+      </div>
+      <img class="hero__photo" src="assets/images/profile/hero-retrato.png" alt="Retrato profissional de braços cruzados, camisa social azul" width="1086" height="1448" fetchpriority="high">
+      <svg class="hero__wave" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path class="hero__wave-fill" d="M0 120C240 40 480 150 760 110S1200 20 1440 40V200H0z"/><path class="hero__wave-line" d="M0 120C240 40 480 150 760 110S1200 20 1440 40"/></svg>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="container about__grid">
+        <figure class="about__photo"><img src="assets/images/profile/profile.jpg" alt="Retrato em preto e branco de óculos espelhados e gravata" loading="lazy" width="949" height="1280"></figure>
+        <div>
+          <h2>Olá!<br>Eu sou Everton Bernardino.</h2>
+          <p>Sou formado em Análise e Desenvolvimento de Sistemas pela Unicesumar (2023) e atualmente atuo como Analista de Suporte Técnico na Unifique.</p>
+          <p>Tenho quase 10 anos de experiência em marketing digital e design, com atuação na criação de artes gráficas, edição de vídeos, gestão de tráfego pago no Google e Meta Ads e desenvolvimento de campanhas publicitárias. Possuo domínio de ferramentas como Photoshop, Illustrator, InDesign, CorelDRAW, Premiere e After Effects.</p>
+          <p>Minha experiência combina criatividade, visão estratégica e conhecimento técnico, permitindo atuar desde a criação dos materiais até a execução e análise de campanhas, unindo marketing e tecnologia.</p>
+          <a class="btn btn--blue" href="assets/curriculo.pdf" download>Baixar currículo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section section--alt" id="habilidades">
+      <div class="container services__grid">
+        <div>
+          <h2>Minhas habilidades</h2>
+          <p>Tecnologia, design e marketing: do desenvolvimento do site à criação e divulgação do material.</p>
+          <div class="services__nav"><button type="button" class="services__arrow" data-dir="-1" aria-label="Serviços anteriores">&#8249;</button><button type="button" class="services__arrow" data-dir="1" aria-label="Próximos serviços">&#8250;</button></div>
+        </div>
+        <ul class="services__list" id="services-track" tabindex="0" aria-label="Lista de serviços">
+          <li class="card"><img class="card__icon" src="assets/icons/icon-web.svg" alt="" width="44" height="44"><h3>Desenvolvimento web</h3><p>Sites e sistemas com HTML5, CSS3, JavaScript, TypeScript, Angular, Bootstrap, Java, Spring Boot, Hibernate e JPA.</p></li>
+          <li class="card"><img class="card__icon" src="assets/icons/icon-graphic.svg" alt="" width="44" height="44"><h3>Programação</h3><p>Linguagens C, C++, Python, Java e SQL.</p></li>
+          <li class="card"><img class="card__icon" src="assets/icons/icon-ux.svg" alt="" width="44" height="44"><h3>Design gráfico</h3><p>Criativos para redes sociais, banners, panfletos e embalagens com Photoshop, Illustrator, InDesign, CorelDRAW e Lightroom.</p></li>
+          <li class="card"><img class="card__icon" src="assets/icons/icon-web.svg" alt="" width="44" height="44"><h3>Edição de vídeo</h3><p>Edição de vídeos para campanhas, com efeitos visuais, transições, legendas e trilhas, usando Premiere e After Effects.</p></li>
+          <li class="card"><img class="card__icon" src="assets/icons/icon-ux.svg" alt="" width="44" height="44"><h3>Marketing digital</h3><p>Estratégias com foco em resultados, acompanhando cliques, conversões, CPA e ROI, e gestão de redes sociais.</p></li>
+          <li class="card"><img class="card__icon" src="assets/icons/icon-graphic.svg" alt="" width="44" height="44"><h3>Suporte técnico</h3><p>Atendimento por múltiplos canais, diagnóstico inicial, registro de protocolos e cumprimento de SLAs.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <h2 class="section__title">Meus trabalhos</h2>
+        <div class="filters" role="group" aria-label="Filtrar projetos">
+          <button class="filters__btn is-active" data-filter="all">Todos</button>
+          <button class="filters__btn" data-filter="fotografia">Fotografias</button>
+          <button class="filters__btn" data-filter="arte">Artes</button>
+          <button class="filters__btn" data-filter="video">Vídeos</button>
+          <button class="filters__btn" data-filter="programacao">Programação</button>
+        </div>
+        <ul class="gallery">
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Cinta de reboque"><img src="assets/images/projects/cinta-reboque.webp" alt="Cinta de reboque Technoise com caixa e bolsa de transporte" loading="lazy" width="700" height="700"><span class="gallery__caption">Cinta de reboque</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Pneu off-road"><img src="assets/images/projects/pneu-veiculo.webp" alt="Pneu off-road com roda preta montado em veículo" loading="lazy" width="700" height="700"><span class="gallery__caption">Pneu off-road</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Bumper tubular"><img src="assets/images/projects/bumper.webp" alt="Bumper tubular preto com protetor frontal em alumínio escovado" loading="lazy" width="700" height="700"><span class="gallery__caption">Bumper tubular</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Roda Valor"><img src="assets/images/projects/roda.webp" alt="Roda Valor cinza grafite com anel de aro perfurado" loading="lazy" width="720" height="900"><span class="gallery__caption">Roda Valor</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Retrovisor lateral"><img src="assets/images/projects/retrovisor.webp" alt="Retrovisor redondo com suporte preto" loading="lazy" width="700" height="700"><span class="gallery__caption">Retrovisor lateral</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Peças em alumínio"><img src="assets/images/projects/pecas-vermelhas.webp" alt="Par de peças em alumínio vermelho com parafusos" loading="lazy" width="700" height="700"><span class="gallery__caption">Peças em alumínio</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Banda de rodagem"><img src="assets/images/projects/pneu-banda.webp" alt="Banda de rodagem de pneu off-road" loading="lazy" width="700" height="700"><span class="gallery__caption">Banda de rodagem</span></button></li>
+          <li class="gallery__item" data-category="fotografia"><button type="button" class="gallery__open" aria-label="Ampliar: Escapamento em inox"><img src="assets/images/projects/escapamento.webp" alt="Tubo de escapamento em aço inox com junta flexível" loading="lazy" width="700" height="700"><span class="gallery__caption">Escapamento em inox</span></button></li>
+        
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Marca UTV Racing"><img src="assets/images/projects/arte-utv-racing.webp" alt="Arte com o logotipo UTV Racing sobre paisagem de montanhas" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Marca UTV Racing</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Promoção pneu UT1"><img src="assets/images/projects/arte-pneu-ut1.webp" alt="Arte promocional de pneu UT1 com roda preta" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Promoção pneu UT1</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Banner UTV Parts BR"><img src="assets/images/projects/arte-banner-utv-parts.webp" alt="Banner com o logotipo UTV Parts BR" loading="lazy" width="1000" height="370"><span class="gallery__caption">Banner UTV Parts BR</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Grade frontal Maverick X3"><img src="assets/images/projects/arte-grade-frontal.webp" alt="Arte de produto: grade frontal UTV para Can-Am Maverick X3" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Grade frontal Maverick X3</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Extensor de para-lama"><img src="assets/images/projects/arte-extensor-para-lama.webp" alt="Arte de produto: extensor de para-lama para Can-Am Maverick X3" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Extensor de para-lama</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Promoção pneu UTV XT"><img src="assets/images/projects/arte-promocao-pneu-xt.webp" alt="Arte de promoção do pneu UTV XT com medidas e preços" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Promoção pneu UTV XT</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Cinta de reboque"><img src="assets/images/projects/arte-cinta-reboque.webp" alt="Arte de produto: cinta de reboque 7,5 cm por 6,1 m" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Cinta de reboque</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Cabo RCA Technoise"><img src="assets/images/projects/arte-cabo-rca.webp" alt="Arte com cabo RCA vermelho e a marca Technoise" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Cabo RCA Technoise</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Cabos de bateria"><img src="assets/images/projects/arte-cabos-bateria.webp" alt="Arte de catálogo de cabos de bateria e fios paralelos" loading="lazy" width="809" height="1000"><span class="gallery__caption">Cabos de bateria</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Reposição de cabos e fios"><img src="assets/images/projects/arte-reposicao-cabos.webp" alt="Arte de campanha de reposição de cabos e fios" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Reposição de cabos e fios</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Cabos Real Power"><img src="assets/images/projects/arte-real-power.webp" alt="Arte de lançamento dos cabos de alimentação Real Power" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Cabos Real Power</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: UT1 Tires"><img src="assets/images/projects/arte-ut1-tires.webp" alt="Arte de Black Friday destacando os benefícios do pneu UT1 Tires" loading="lazy" width="1000" height="1000"><span class="gallery__caption">UT1 Tires</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Desconto UT1 Tires"><img src="assets/images/projects/arte-ut1-desconto.webp" alt="Arte de Black Friday do pneu UT1 Tires medida 30x10 R14" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Desconto UT1 Tires</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Grade dianteira"><img src="assets/images/projects/arte-grade-dianteira.webp" alt="Arte de novo produto: grade dianteira DRT Motor Sports" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Grade dianteira</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Para-choque traseiro"><img src="assets/images/projects/arte-para-choque-traseiro.webp" alt="Arte de novo produto: para-choque traseiro com suporte para pneus" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Para-choque traseiro</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Loja online de peças"><img src="assets/images/projects/arte-loja-online.webp" alt="Arte de divulgação da loja online de peças para UTV" loading="lazy" width="628" height="905"><span class="gallery__caption">Loja online de peças</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Pneu 30x10 R14"><img src="assets/images/projects/arte-pneu-30x10.webp" alt="Arte de promoção exclusiva do pneu 30x10 R14" loading="lazy" width="542" height="924"><span class="gallery__caption">Pneu 30x10 R14</span></button></li>
+        
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Campanha Volta Filho Meu"><img src="assets/images/projects/arte-culto-jovens-volta-filho-meu.webp" alt="Arte de divulgação do Culto dos Jovens da campanha Volta Filho Meu" loading="lazy" width="800" height="1000"><span class="gallery__caption">Campanha Volta Filho Meu</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Culto de Vitória – encerramento"><img src="assets/images/projects/arte-culto-vitoria-encerramento.webp" alt="Arte de divulgação do Culto de Vitória, encerramento da campanha" loading="lazy" width="667" height="1000"><span class="gallery__caption">Culto de Vitória – encerramento</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Culto de Jovens"><img src="assets/images/projects/arte-culto-jovens-setembro.webp" alt="Arte de divulgação do Culto de Jovens em tons de laranja e preto" loading="lazy" width="667" height="1000"><span class="gallery__caption">Culto de Jovens</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Culto de Jovens – hoje"><img src="assets/images/projects/arte-culto-jovens-hoje.webp" alt="Arte de divulgação do Culto de Jovens com o aviso “Hoje”" loading="lazy" width="729" height="1000"><span class="gallery__caption">Culto de Jovens – hoje</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Congresso de Jovens"><img src="assets/images/projects/arte-congresso-jovens.webp" alt="Arte de divulgação do Congresso de Jovens" loading="lazy" width="1000" height="1000"><span class="gallery__caption">Congresso de Jovens</span></button></li>
+          <li class="gallery__item" data-category="arte"><button type="button" class="gallery__open" aria-label="Ampliar: Culto de Vitória – início"><img src="assets/images/projects/arte-culto-vitoria-inicio.webp" alt="Arte de divulgação do Culto de Vitória, início da campanha" loading="lazy" width="1000" height="747"><span class="gallery__caption">Culto de Vitória – início</span></button></li>
+        
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-01.mp4" aria-label="Assistir: Flexíveis de freio Streamline"><img src="assets/images/projects/video-01.webp" alt="Capa do vídeo: Flexíveis de freio Streamline" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Flexíveis de freio Streamline</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-02.mp4" aria-label="Assistir: Produto Technoise"><img src="assets/images/projects/video-02.webp" alt="Capa do vídeo: Produto Technoise" loading="lazy" width="852" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Produto Technoise</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-03.mp4" aria-label="Assistir: Vinheta Technoise"><img src="assets/images/projects/video-03.webp" alt="Capa do vídeo: Vinheta Technoise" loading="lazy" width="852" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Vinheta Technoise</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-04.mp4" aria-label="Assistir: UTV em detalhe"><img src="assets/images/projects/video-04.webp" alt="Capa do vídeo: UTV em detalhe" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">UTV em detalhe</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-05.mp4" aria-label="Assistir: Unboxing UTV Parts"><img src="assets/images/projects/video-05.webp" alt="Capa do vídeo: Unboxing UTV Parts" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Unboxing UTV Parts</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-06.mp4" aria-label="Assistir: Pneu UT1"><img src="assets/images/projects/video-06.webp" alt="Capa do vídeo: Pneu UT1" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Pneu UT1</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-07.mp4" aria-label="Assistir: Pneus para UTV"><img src="assets/images/projects/video-07.webp" alt="Capa do vídeo: Pneus para UTV" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Pneus para UTV</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-08.mp4" aria-label="Assistir: Apresentação UTV Racing"><img src="assets/images/projects/video-08.webp" alt="Capa do vídeo: Apresentação UTV Racing" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Apresentação UTV Racing</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-09.mp4" aria-label="Assistir: Rhino Offroad"><img src="assets/images/projects/video-09.webp" alt="Capa do vídeo: Rhino Offroad" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Rhino Offroad</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-10.mp4" aria-label="Assistir: Pneus e acessórios"><img src="assets/images/projects/video-10.webp" alt="Capa do vídeo: Pneus e acessórios" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Pneus e acessórios</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-11.mp4" aria-label="Assistir: Pneus e acessórios – parte 2"><img src="assets/images/projects/video-11.webp" alt="Capa do vídeo: Pneus e acessórios – parte 2" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Pneus e acessórios – parte 2</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-12.mp4" aria-label="Assistir: Pista de terra"><img src="assets/images/projects/video-12.webp" alt="Capa do vídeo: Pista de terra" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Pista de terra</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-13.mp4" aria-label="Assistir: Pneu Claw XTR"><img src="assets/images/projects/video-13.webp" alt="Capa do vídeo: Pneu Claw XTR" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Pneu Claw XTR</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-14.mp4" aria-label="Assistir: UTV na estrada de terra"><img src="assets/images/projects/video-14.webp" alt="Capa do vídeo: UTV na estrada de terra" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">UTV na estrada de terra</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-15.mp4" aria-label="Assistir: UTV preto e verde"><img src="assets/images/projects/video-15.webp" alt="Capa do vídeo: UTV preto e verde" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">UTV preto e verde</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-video="assets/videos/video-16.mp4" aria-label="Assistir: UTV em ação"><img src="assets/images/projects/video-16.webp" alt="Capa do vídeo: UTV em ação" loading="lazy" width="270" height="480"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">UTV em ação</span></button></li>
+        
+          <li class="gallery__item gallery__item--repo" data-category="programacao"><a class="gallery__link" href="https://github.com/EvertonBernardino/Pokedex" target="_blank" rel="noopener" aria-label="Abrir o repositório Pokedex no GitHub (abre em nova aba)"><img src="assets/images/projects/repo-Pokedex.webp" alt="Capa do repositório Pokedex" loading="lazy" width="800" height="800"><span class="gallery__external" aria-hidden="true">GitHub &#8599;</span><span class="gallery__caption">Pokedex</span></a></li>
+          <li class="gallery__item gallery__item--repo" data-category="programacao"><a class="gallery__link" href="https://github.com/EvertonBernardino/calculadora" target="_blank" rel="noopener" aria-label="Abrir o repositório Calculadora no GitHub (abre em nova aba)"><img src="assets/images/projects/repo-calculadora.webp" alt="Capa do repositório Calculadora" loading="lazy" width="800" height="800"><span class="gallery__external" aria-hidden="true">GitHub &#8599;</span><span class="gallery__caption">Calculadora</span></a></li>
+          <li class="gallery__item gallery__item--repo" data-category="programacao"><a class="gallery__link" href="https://github.com/EvertonBernardino/projeto-cordel" target="_blank" rel="noopener" aria-label="Abrir o repositório Projeto Cordel no GitHub (abre em nova aba)"><img src="assets/images/projects/repo-projeto-cordel.webp" alt="Capa do repositório Projeto Cordel" loading="lazy" width="800" height="800"><span class="gallery__external" aria-hidden="true">GitHub &#8599;</span><span class="gallery__caption">Projeto Cordel</span></a></li>
+          <li class="gallery__item gallery__item--repo" data-category="programacao"><a class="gallery__link" href="https://github.com/EvertonBernardino/magazord-frontend-test" target="_blank" rel="noopener" aria-label="Abrir o repositório Magazord Front-end Test no GitHub (abre em nova aba)"><img src="assets/images/projects/repo-magazord-frontend-test.webp" alt="Capa do repositório Magazord Front-end Test" loading="lazy" width="800" height="800"><span class="gallery__external" aria-hidden="true">GitHub &#8599;</span><span class="gallery__caption">Magazord Front-end Test</span></a></li>
+        
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-youtube="fSIjEySu8gY" aria-label="Assistir no YouTube: Vídeo no YouTube 1"><img src="https://i.ytimg.com/vi/fSIjEySu8gY/hqdefault.jpg" data-fallback="assets/images/projects/youtube-1.webp" alt="Capa do vídeo: Vídeo no YouTube 1" loading="lazy" width="960" height="540"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Vídeo no YouTube 1</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-youtube="aPyM5CGZhAM" aria-label="Assistir no YouTube: Vídeo no YouTube 2"><img src="https://i.ytimg.com/vi/aPyM5CGZhAM/hqdefault.jpg" data-fallback="assets/images/projects/youtube-2.webp" alt="Capa do vídeo: Vídeo no YouTube 2" loading="lazy" width="960" height="540"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Vídeo no YouTube 2</span></button></li>
+          <li class="gallery__item gallery__item--video" data-category="video"><button type="button" class="gallery__open" data-youtube="vw-mU_XRbxU" aria-label="Assistir no YouTube: Vídeo no YouTube 3"><img src="https://i.ytimg.com/vi/vw-mU_XRbxU/hqdefault.jpg" data-fallback="assets/images/projects/youtube-3.webp" alt="Capa do vídeo: Vídeo no YouTube 3" loading="lazy" width="960" height="540"><span class="gallery__play" aria-hidden="true"></span><span class="gallery__caption">Vídeo no YouTube 3</span></button></li>
+        </ul>
+        <button type="button" class="btn btn--blue gallery__more" hidden>Mostrar mais</button>
+      </div>
+    </section>
+
+    <section class="skills section" id="conhecimento">
+      <div class="container">
+        <h2>Níveis de conhecimento</h2>
+        <ul class="skills__list">
+          <li><div class="skill__head"><span>HTML5 e CSS3</span><span class="skill__value">85%</span></div><div class="skill__bar" role="progressbar" aria-label="HTML5 e CSS3" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85" data-value="85"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>JavaScript</span><span class="skill__value">75%</span></div><div class="skill__bar" role="progressbar" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75" data-value="75"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>Java</span><span class="skill__value">65%</span></div><div class="skill__bar" role="progressbar" aria-label="Java" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" data-value="65"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>Python</span><span class="skill__value">65%</span></div><div class="skill__bar" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" data-value="65"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>SQL</span><span class="skill__value">65%</span></div><div class="skill__bar" role="progressbar" aria-label="SQL" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" data-value="65"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>Angular</span><span class="skill__value">60%</span></div><div class="skill__bar" role="progressbar" aria-label="Angular" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" data-value="60"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>Photoshop</span><span class="skill__value">90%</span></div><div class="skill__bar" role="progressbar" aria-label="Photoshop" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90" data-value="90"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>Illustrator</span><span class="skill__value">80%</span></div><div class="skill__bar" role="progressbar" aria-label="Illustrator" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80" data-value="80"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>Premiere</span><span class="skill__value">75%</span></div><div class="skill__bar" role="progressbar" aria-label="Premiere" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75" data-value="75"><div class="skill__fill"></div></div></li>
+          <li><div class="skill__head"><span>After Effects</span><span class="skill__value">65%</span></div><div class="skill__bar" role="progressbar" aria-label="After Effects" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" data-value="65"><div class="skill__fill"></div></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="experience section" id="experiencia">
+      <div class="container">
+        <h2 class="section__title">Formação e experiência</h2>
+        <ol class="timeline">
+          <li><img class="timeline__logo" src="assets/icons/logo-a.svg" alt="" width="36" height="36"><time datetime="2024-03">Mar 2024 – atual</time><h3>Analista de suporte técnico</h3><span class="timeline__type">Experiência · Unifique, Timbó (SC)</span><p>Atendimento ao cliente por múltiplos canais, diagnóstico inicial, registro de protocolos, encaminhamento às equipes técnicas e cumprimento de SLAs.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-b.svg" alt="" width="36" height="36"><time datetime="2026-01">2026</time><h3>Certificado em ITSM 5, COBIT e CMMI</h3><span class="timeline__type">Formação</span><p>Integração de frameworks para governança de TI, gestão de serviços e melhoria contínua.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-c.svg" alt="" width="36" height="36"><time datetime="2023-01">2023 – 2025</time><h3>Freelancer de marketing</h3><span class="timeline__type">Experiência</span><p>Atuação autônoma em marketing digital e design para diversos clientes.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-a.svg" alt="" width="36" height="36"><time datetime="2023-06">2023</time><h3>Bootcamp Fullstack Java + Angular</h3><span class="timeline__type">Formação · Digital Innovation One</span><p>Java, Spring Boot, Hibernate, JPA, Maven, Angular, TypeScript, HTML, CSS e Bootstrap, com projetos reais.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-b.svg" alt="" width="36" height="36"><time datetime="2021-02">2021 – 2023</time><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><span class="timeline__type">Formação · UniCesumar</span><p>Com certificações intermediárias de Assistente de Programador (2022) e Projetista de Sistemas (2023).</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-c.svg" alt="" width="36" height="36"><time datetime="2021-06">Jun 2021 – set 2023</time><h3>Assistente de marketing</h3><span class="timeline__type">Experiência · FPL Assessoria em Comércio Exterior</span><p>Criativos e vídeos para campanhas, e estratégias de marketing acompanhando CPA e ROI.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-a.svg" alt="" width="36" height="36"><time datetime="2018-02">2018</time><h3>Assistente de marketing</h3><span class="timeline__type">Experiência · Fabiana Solar Maia Lima Cursos</span><p>Conteúdos visuais, vídeos e gestão de redes sociais para aumentar engajamento e vendas.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-b.svg" alt="" width="36" height="36"><time datetime="2015-03">Mar 2015 – out 2018</time><h3>Instrutor de informática</h3><span class="timeline__type">Experiência · Fabiana Solar Maia Lima Cursos</span><p>Instrução em cursos interativos, acompanhamento dos alunos e elaboração e correção de provas.</p></li>
+          <li><img class="timeline__logo" src="assets/icons/logo-c.svg" alt="" width="36" height="36"><time datetime="2013-01">2013 – 2015</time><h3>Curso de Design Gráfico</h3><span class="timeline__type">Formação</span><p>Photoshop, CorelDRAW, InDesign, Animate, AutoCAD, 3ds Max, After Effects e Premiere Pro.</p></li>
+        </ol>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container footer__grid">
+      <div>
+        <h2>Contato</h2>
+        <ul class="footer__contacts">
+          <li><img class="footer__icon" src="assets/icons/contact-location.svg" alt="" width="22" height="22"><span>Indaial, Santa Catarina, Brasil</span></li>
+          <li><img class="footer__icon" src="assets/icons/contact-whatsapp.svg" alt="" width="22" height="22"><a href="https://wa.me/5547991146459" target="_blank" rel="noopener">WhatsApp: (47) 99114-6459</a></li>
+          <li><img class="footer__icon" src="assets/icons/contact-email.svg" alt="" width="22" height="22"><a href="mailto:ceverto11@gmail.com">ceverto11@gmail.com</a></li>
+        </ul>
+        <p>Idiomas: português (nativo) e inglês (básico)</p>
+      </div>
+      <ul class="footer__social">
+        <li><a href="https://github.com/EvertonBernardino" rel="noopener" target="_blank"><img class="footer__icon" src="assets/icons/contact-github.svg" alt="" width="22" height="22"><span>GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/everton-c-s-bernardino/" rel="noopener" target="_blank"><img class="footer__icon" src="assets/icons/contact-linkedin.svg" alt="" width="22" height="22"><span>LinkedIn</span></a></li>
+        <li><a href="https://www.instagram.com/_everton_bernardino_/" rel="noopener" target="_blank"><img class="footer__icon" src="assets/icons/contact-instagram.svg" alt="" width="22" height="22"><span>Instagram</span></a></li>
+      </ul>
+    </div>
+    <div class="container footer__stats">
+      <p class="footer__visits" hidden><img class="footer__icon" src="assets/icons/contact-visits.svg" alt="" width="22" height="22"><span>Acessos: <strong id="visit-count"></strong></span></p>
+      <p class="footer__note">Este site mede acessos de forma anônima e sem cookies (GoatCounter).</p>
+    </div>
+    <p class="footer__copy">© 2026 Everton Carlos Silva Bernardino. Todos os direitos reservados.</p>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Visualização do trabalho">
+    <button type="button" class="lightbox__close" aria-label="Fechar">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Imagem anterior">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <video class="lightbox__video" controls playsinline preload="metadata" hidden></video>
+      <iframe class="lightbox__embed" title="Vídeo do YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe>
+      <figcaption class="lightbox__caption"></figcaption>
+      <a class="lightbox__youtube" target="_blank" rel="noopener" hidden>Abrir no YouTube &#8599;</a>
+      <span class="lightbox__counter" aria-live="polite"></span>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Próxima imagem">&#8250;</button>
+  </dialog>
+
+  <script data-goatcounter="https://ceverton.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>
