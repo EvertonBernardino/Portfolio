@@ -89,8 +89,9 @@ As visitas são registradas pelo GoatCounter (conta `ceverton`, sem cookies), co
 
 - **Textos e seções:** `index.html`.
 - **Cores, fontes e espaçamentos:** variáveis em `css/style.css`.
-- **Fotos e artes:** `assets/images/`. Cada item da galeria tem `data-category` (`fotografia`, `arte`, `video` ou `programacao`) que casa com o `data-filter` dos botões de filtro.
+- **Fotos e artes:** `assets/images/`. Cada item da galeria tem `data-category` (`fotografia`, `arte`, `video`, `programacao` ou `catalogo`) que casa com o `data-filter` dos botões de filtro.
 - **Vídeos:** `assets/videos/` (MP4/H.264). Cada vídeo precisa de uma capa em `assets/images/projects/`.
+- **Catálogo:** guia "Catálogo" (páginas em `assets/images/catalogo/`, uma por item, e o PDF completo em `assets/catalogo-2024.pdf`). Para trocar, substitua os arquivos mantendo os nomes (`pagina-01.webp` a `pagina-14.webp`).
 - **Currículo:** substitua `assets/curriculo.pdf` mantendo o nome do arquivo.
 
 ## Checklist antes de publicar

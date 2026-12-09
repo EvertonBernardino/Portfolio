@@ -86,7 +86,7 @@ export function initLightbox() {
   }
 
   async function open(item) {
-    list = [...gallery.querySelectorAll(".gallery__item")].filter((el) => !el.hidden && !el.classList.contains("gallery__item--repo"));
+    list = [...gallery.querySelectorAll(".gallery__item")].filter((el) => !el.hidden && !el.classList.contains("gallery__item--link"));
     index = list.indexOf(item);
     closing = false;
     fill(item);

@@ -77,3 +77,6 @@ html.has-lightbox { overflow: hidden; }
 /* Repositórios: abrem no GitHub */
 .gallery__external { position: absolute; top: .6rem; right: .6rem; padding: .2rem .6rem; border-radius: 1rem; background: rgba(26, 92, 255, .9); font-size: .7rem; font-weight: 600; transition: background .2s; }
 .gallery__item:hover .gallery__external { background: var(--blue-light); }
+
+/* Páginas do catálogo: miniatura mostra o topo da página; a ampliação mostra inteira */
+.gallery__item--page img { object-position: top; }

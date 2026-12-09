@@ -1,4 +1,0 @@
-.about__grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; align-items: center; }
-.about__photo { position: relative; }
-.about__photo::after { content: ""; position: absolute; right: -16px; bottom: -16px; width: 50px; height: 50px; background: linear-gradient(var(--blue), var(--blue-light)); z-index: -1; }
-.about__photo img { width: 100%; }

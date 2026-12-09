@@ -24,6 +24,7 @@ export function initPortfolioGallery() {
   if (!gallery || !moreButton) return;
 
   const items = [...gallery.querySelectorAll(".gallery__item")];
+  const originalOrder = [...items];
   let filter = "all";
   let rowsShown = ROWS_STEP;
 
@@ -37,7 +38,8 @@ export function initPortfolioGallery() {
 
   function layout() {
     items.forEach((item) => {
-      item.hidden = filter !== "all" && item.dataset.category !== filter;
+      // Na guia "Todos" as páginas do catálogo ficam de fora (aparecem só na guia Catálogo)
+      item.hidden = filter === "all" ? item.hasAttribute("data-hide-in-all") : item.dataset.category !== filter;
       item.classList.remove("is-collapsed");
     });
 
@@ -76,6 +78,7 @@ export function initPortfolioGallery() {
       filter = button.dataset.filter;
       rowsShown = ROWS_STEP;
       if (filter === "all") shuffle();
+      else gallery.append(...originalOrder); // demais guias seguem a ordem natural (páginas do catálogo em sequência)
       layout();
     });
   });
